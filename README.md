@@ -2,7 +2,7 @@
 
 Official code, deterministic UEB-2024 finite-state parser, zero-leakage dataset splits, precomputed benchmark summaries, and 29 EXIF-stripped smartphone signage photographs for:
 
-> **"Decoupling Visual Dot-Lattice Sensing from Linguistic Grammar: Aspect-Preserving Braille Cell Modeling and Deterministic UEB Decoding for Natural-Scene Camera-Based Assistive Reading"** (*Sensors*, MDPI)  
+> **"Decoupling Dot-Lattice Sensing from Linguistic Grammar: Aspect-Preserving Cell Modeling for Camera-Based Braille Reading in Natural Scenes"** (*Sensors*, MDPI)  
 > Yu Sun, Wenhao Chen*, Wenhui Zhao, Haoran Sun, Yifan Gong, and Yaxuan Zhang (Changchun University)
 
 ## Core Methodology
