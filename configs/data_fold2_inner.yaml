@@ -1,0 +1,8 @@
+# E-Braille-Sign Relative Fold 2 Inner Config
+
+path: .
+train: splits/fold2_inner_train.txt
+val: splits/fold2_inner_val.txt
+
+names:
+  0: braille_region

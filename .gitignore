@@ -1,0 +1,29 @@
+# Third-party ScienceDB imagery (1..554, CC BY-NC-ND 4.0), labels, synthetic outputs & local checkpoints
+data/E-Braille-Sign/synthetic/
+data/E-Braille-Sign/labels/
+runs/
+scratch/
+
+# Exclude locally placed third-party public images (1..554.jpg) and non-redistributed reference boards
+data/E-Braille-Sign/images/**/[0-9].jpg
+data/E-Braille-Sign/images/**/[0-9][0-9].jpg
+data/E-Braille-Sign/images/**/[0-4][0-9][0-9].jpg
+data/E-Braille-Sign/images/**/5[0-4][0-9].jpg
+data/E-Braille-Sign/images/**/55[0-4].jpg
+data/E-Braille-Sign/images/**/579.jpg
+data/E-Braille-Sign/images/**/581.jpg
+data/E-Braille-Sign/images/**/582.jpg
+data/E-Braille-Sign/images/**/583.jpg
+data/E-Braille-Sign/images/**/585.jpg
+data/E-Braille-Sign/images/**/587.jpg
+data/E-Braille-Sign/images/**/589.jpg
+
+# Model weights, archives & Python caches
+*.pt
+*.pth
+*.zip
+*.sha256
+*.pyc
+__pycache__/
+.pytest_cache/
+*.log

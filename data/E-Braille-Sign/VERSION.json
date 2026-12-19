@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "name": "E-Braille-Sign",
+  "full_name": "English Braille Signage Recognition Dataset in Natural Scenes",
+  "updated_at": "2026-10-14T18:00:00+08:00",
+  "status": "benchmark_curated_from_sciencedb_and_smartphone_expansion",
+  "license": {
+    "public_base_images_1_to_554": {
+      "license": "CC BY-NC-ND 4.0",
+      "citation": "Lu, L., Wu, D., and Xiong, J. (2024). Natural Scene Braille Character Recognition Dataset. Science Data Bank (ScienceDB).",
+      "doi": "10.57760/sciencedb.j00188.00007",
+      "staged_images": 526,
+      "held_out_test_images": 70
+    },
+    "smartphone_expansion_images_555_to_590_and_sequence_reannotations": {
+      "license": "CC BY-NC-SA 4.0",
+      "staged_images": 36,
+      "author_photographed_redistributed_images": 29,
+      "redistributed_image_ids": "555-578, 580, 584, 586, 588, 590",
+      "reference_board_excluded_raw_ids": "579, 581, 582, 583, 585, 587, 589",
+      "capture_method": "29 author handheld-smartphone photographs of public corridor/elevator/ATM tactile Braille signage (redistributed EXIF-free under CC BY-NC-SA 4.0) plus 7 tactile alphabet/digit reference boards used strictly in training/validation (excluded from raw-image redistribution)",
+      "overlay_annotations": "499 sequence-level English + UEB Unicode Braille cell (U+2801..U+283F) + 9-category ground truth"
+    }
+  },
+  "dataset_lineage": {
+    "raw_collected_signage_images": 562,
+    "v1_preliminary_pipeline_images": 554,
+    "quality_verified_benchmark_images": 448,
+    "annotated_braille_bounding_boxes": 940,
+    "average_boxes_per_image": 2.10
+  },
+  "nested_cross_validation_splits": {
+    "fold_0": { "outer_val_images": 96, "braille_boxes": 172, "avg_boxes_per_img": 1.79 },
+    "fold_1": { "outer_val_images": 87, "braille_boxes": 153, "avg_boxes_per_img": 1.76 },
+    "fold_2": { "outer_val_images": 88, "braille_boxes": 171, "avg_boxes_per_img": 1.94 },
+    "fold_3": { "outer_val_images": 89, "braille_boxes": 139, "avg_boxes_per_img": 1.56 },
+    "fold_4": { "outer_val_images": 88, "braille_boxes": 305, "avg_boxes_per_img": 3.47 },
+    "total_benchmark": { "images": 448, "boxes": 940, "avg_boxes_per_img": 2.10 }
+  },
+  "sequence_recognition_splits": {
+    "train_crops": 298,
+    "val_crops": 102,
+    "test_crops": 99,
+    "vocabulary_size": 62,
+    "legacy_english_vocab_size": 62,
+    "braille_cell_vocab_size": 65,
+    "blank_index": 0
+  }
+}

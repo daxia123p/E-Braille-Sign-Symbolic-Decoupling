@@ -1,0 +1,298 @@
+braille_crops/train/1_region0.jpg	video drop	⠧⠊⠙⠑⠕ ⠙⠗⠕⠏	facility_sign	other
+braille_crops/train/100_region0.jpg	Happy Birthday	⠠⠓⠁⠏⠏⠽ ⠠⠃⠊⠗⠞⠓⠙⠁⠽	phrase	other
+braille_crops/train/101_region0.jpg	Happy Birthday	⠠⠓⠁⠏⠏⠽ ⠠⠃⠊⠗⠞⠓⠙⠁⠽	phrase	other
+braille_crops/train/102_region0.jpg	Happy Birthday	⠠⠓⠁⠏⠏⠽ ⠠⠃⠊⠗⠞⠓⠙⠁⠽	phrase	other
+braille_crops/train/103_region0.jpg	Merry Christmas	⠠⠍⠑⠗⠗⠽ ⠠⠉⠓⠗⠊⠎⠞⠍⠁⠎	phrase	other
+braille_crops/train/105_region0.jpg	To My Grandpa	⠠⠞⠕ ⠠⠍⠽ ⠠⠛⠗⠁⠝⠙⠏⠁	phrase	other
+braille_crops/train/107_region0.jpg	A Joyous Christmas	⠠⠁ ⠠⠚⠕⠽⠕⠥⠎ ⠠⠉⠓⠗⠊⠎⠞⠍⠁⠎	phrase	other
+braille_crops/train/108_region0.jpg	Happy Birthday	⠠⠓⠁⠏⠏⠽ ⠠⠃⠊⠗⠞⠓⠙⠁⠽	phrase	other
+braille_crops/train/109_region0.jpg	happy	⠓⠁⠏⠏⠽	word	other
+braille_crops/train/109_region1.jpg	birthday	⠃⠊⠗⠞⠓⠙⠁⠽	word	other
+braille_crops/train/112_region0.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/112_region3.jpg	-1	⠤⠼⠁	floor_number	elevator
+braille_crops/train/112_region4.jpg	bell	⠃⠑⠇⠇	elevator_button	elevator
+braille_crops/train/112_region5.jpg	call	⠉⠁⠇⠇	elevator_button	elevator
+braille_crops/train/112_region6.jpg	cls	⠉⠇⠎	elevator_button	elevator
+braille_crops/train/112_region7.jpg	opn	⠕⠏⠝	elevator_button	elevator
+braille_crops/train/112_region8.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/112_region9.jpg	dn	⠙⠝	elevator_button	elevator
+braille_crops/train/112_region10.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/112_region11.jpg	dn	⠙⠝	elevator_button	elevator
+braille_crops/train/113_region0.jpg	Happy	⠠⠓⠁⠏⠏⠽ ⠠⠃⠊⠗⠞⠓⠙⠁⠽	phrase	other
+braille_crops/train/116_region0.jpg	5	⠼⠑	floor_number	elevator
+braille_crops/train/116_region3.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/116_region5.jpg	do	⠙⠕	elevator_button	elevator
+braille_crops/train/12_region0.jpg	unisex toilet rh	⠥⠝⠊⠎⠑⠭ ⠞⠕⠊⠇⠑⠞ ⠗⠓	restroom_sign	restroom
+braille_crops/train/120_region0.jpg	Amen	⠠⠁⠍⠑⠝	word	other
+braille_crops/train/125_region0.jpg	unisex toilet rh	⠥⠝⠊⠎⠑⠭ ⠞⠕⠊⠇⠑⠞ ⠗⠓	restroom_sign	restroom
+braille_crops/train/126_region0.jpg	Rainbow	⠠⠗⠁⠊⠝⠃⠕⠺	word	other
+braille_crops/train/127_region0.jpg	ramp start	⠗⠁⠍⠏ ⠎⠞⠁⠗⠞	facility_sign	other
+braille_crops/train/127_region1.jpg	start	⠗⠁⠍⠏ ⠑⠝⠙	facility_sign	other
+braille_crops/train/129_region0.jpg	Congratulations	⠠⠉⠕⠝⠛⠗⠁⠞⠥⠇⠁⠞⠊⠕⠝⠎	word	other
+braille_crops/train/131_region0.jpg	Thinking of You	⠠⠞⠓⠊⠝⠅⠊⠝⠛ ⠕⠋ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/134_region0.jpg	yoga	⠽⠕⠛⠁	word	other
+braille_crops/train/135_region0.jpg	welcome	⠺⠑⠇⠉⠕⠍⠑	word	other
+braille_crops/train/138_region0.jpg	Thank You	⠠⠞⠓⠁⠝⠅ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/142_region0.jpg	3F	⠼⠉ ⠠⠋	floor_number	floor
+braille_crops/train/143_region0.jpg	Thank You	⠠⠞⠓⠁⠝⠅ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/144_region0.jpg	Thank You	⠠⠞⠓⠁⠝⠅ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/148_region0.jpg	Thank You	⠠⠞⠓⠁⠝⠅ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/151_region0.jpg	Happy Birthday	⠠⠓⠁⠏⠏⠽ ⠠⠃⠊⠗⠞⠓⠙⠁⠽	phrase	other
+braille_crops/train/152_region0.jpg	Bejing	⠠⠃⠑⠊⠚⠊⠝⠛	word	other
+braille_crops/train/152_region1.jpg	2008	⠼⠃⠚⠚⠓	number	other
+braille_crops/train/156_region0.jpg	Thank You	⠠⠞⠓⠁⠝⠅ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/159_region0.jpg	starbucks	⠎⠞⠁⠗⠃⠥⠉⠅⠎	word	other
+braille_crops/train/161_region0.jpg	To Cheer You	⠠⠞⠕ ⠠⠉⠓⠑⠑⠗ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/168_region0.jpg	Umoya	⠠⠥⠍⠍⠽⠁	word	other
+braille_crops/train/168_region1.jpg	Aditya	⠠⠁⠙⠊⠞⠽⠁	word	other
+braille_crops/train/172_region0.jpg	iowa	⠊⠕⠺⠁	word	other
+braille_crops/train/173_region0.jpg	unisex toilet rh	⠥⠝⠊⠎⠑⠭ ⠞⠕⠊⠇⠑⠞ ⠗⠓	restroom_sign	restroom
+braille_crops/train/178_region0.jpg	thank	⠞⠓⠁⠝⠅	word	other
+braille_crops/train/178_region1.jpg	you	⠽⠕⠥	word	other
+braille_crops/train/180_region0.jpg	You	⠠⠽⠕⠥	word	other
+braille_crops/train/180_region1.jpg	are	⠁⠗⠑	word	other
+braille_crops/train/180_region3.jpg	loved!	⠇⠕⠧⠑⠙⠖	word	other
+braille_crops/train/181_region0.jpg	I	⠠⠊	word	other
+braille_crops/train/181_region1.jpg	love	⠇⠕⠧⠑	word	other
+braille_crops/train/181_region2.jpg	you	⠽⠕⠥	word	other
+braille_crops/train/187_region0.jpg	Unisex Toilet	⠠⠥⠝⠊⠎⠑⠭ ⠠⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/train/190_region0.jpg	unisex shower	⠥⠝⠊⠎⠑⠭ ⠎⠓⠕⠺⠑⠗	facility_sign	other
+braille_crops/train/195_region1.jpg	2	⠼⠃	number	other
+braille_crops/train/195_region2.jpg	3	⠼⠉	number	other
+braille_crops/train/195_region3.jpg	4	⠼⠙	number	other
+braille_crops/train/195_region4.jpg	5	⠼⠑	number	other
+braille_crops/train/195_region5.jpg	6	⠼⠋	number	other
+braille_crops/train/195_region6.jpg	7	⠼⠛	number	other
+braille_crops/train/195_region7.jpg	8	⠼⠓	number	other
+braille_crops/train/195_region8.jpg	9	⠼⠊	number	other
+braille_crops/train/195_region11.jpg	0	⠼⠚	number	other
+braille_crops/train/199_region0.jpg	hearing loop	⠓⠑⠁⠗⠊⠝⠛ ⠇⠕⠕⠏	facility_sign	other
+braille_crops/train/201_region0.jpg	push	⠏⠥⠎⠓	word	other
+braille_crops/train/202_region0.jpg	2	⠼⠃	floor_number	elevator
+braille_crops/train/213_region0.jpg	Toilets	⠠⠞⠕⠊⠇⠑⠞⠎	restroom_sign	restroom
+braille_crops/train/214_region0.jpg	Toilets	⠠⠞⠕⠊⠇⠑⠞⠎	restroom_sign	restroom
+braille_crops/train/215_region0.jpg	exit	⠑⠭⠊⠞	word	other
+braille_crops/train/217_region0.jpg	pnh 7845	⠏⠝⠓ ⠼⠛⠓⠙⠑	phrase	other
+braille_crops/train/221_region0.jpg	mothers rioom	⠍⠕⠞⠓⠑⠗⠎ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/225_region0.jpg	A-0209	⠰⠠⠁⠤⠼⠃⠚⠊	room_number	room_number
+braille_crops/train/227_region0.jpg	welcome	⠺⠑⠇⠉⠕⠍⠑	word	other
+braille_crops/train/229_region0.jpg	welcome	⠺⠑⠇⠉⠕⠍⠑	word	other
+braille_crops/train/230_region0.jpg	Lounge	⠠⠇⠕⠥⠝⠛⠑	facility_sign	other
+braille_crops/train/232_region0.jpg	Floor 5	⠠⠋⠇⠕⠕⠗ ⠼⠑	room_number	room_number
+braille_crops/train/235_region1.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/235_region2.jpg	0	⠼⠚	floor_number	elevator
+braille_crops/train/240_region0.jpg	love	⠇⠕⠧⠑	word	other
+braille_crops/train/241_region0.jpg	alarm pull cord	⠁⠇⠁⠗⠍ ⠏⠥⠇⠇ ⠉⠕⠗⠙	warning_sign	other
+braille_crops/train/243_region0.jpg	ground floor	⠛⠗⠕⠥⠝⠙ ⠋⠇⠕⠕⠗	floor_number	floor
+braille_crops/train/244_region0.jpg	disabled toilet	⠙⠊⠎⠁⠃⠇⠑⠙ ⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/train/248_region0.jpg	the	⠞⠓⠑	word	other
+braille_crops/train/248_region1.jpg	stevie	⠎⠞⠑⠧⠊⠑	word	other
+braille_crops/train/248_region2.jpg	wonder	⠺⠕⠝⠙⠑⠗	word	other
+braille_crops/train/248_region3.jpg	song party	⠎⠕⠝⠛ ⠏⠁⠗⠞⠽	phrase	other
+braille_crops/train/248_region4.jpg	life	⠇⠊⠋⠑	word	other
+braille_crops/train/249_region0.jpg	elevator	⠑⠇⠑⠧⠁⠞⠕⠗	facility_sign	elevator
+braille_crops/train/250_region0.jpg	toilet	⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/train/254_region0.jpg	restroom	⠗⠑⠎⠞⠗⠕⠕⠍	restroom_sign	restroom
+braille_crops/train/257_region0.jpg	Suite 808	⠠⠎⠥⠊⠞⠑ ⠼⠓⠚⠓	room_number	room_number
+braille_crops/train/258_region0.jpg	floor 3	⠋⠇⠕⠕⠗ ⠼⠉	floor_number	floor
+braille_crops/train/261_region0.jpg	floor 5	⠋⠇⠕⠕⠗ ⠑	floor_number	floor
+braille_crops/train/262_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/train/263_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/train/264_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/train/266_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/train/269_region0.jpg	204	⠼⠃⠚`⠙	room_number	room_number
+braille_crops/train/275_region0.jpg	1700	⠼⠁⠛⠚⠚	room_number	room_number
+braille_crops/train/276_region0.jpg	401	⠙⠚⠁	room_number	room_number
+braille_crops/train/282_region0.jpg	janitors closet	⠚⠁⠝⠊⠞⠕⠗⠎ ⠉⠇⠕⠎⠑⠞	facility_sign	other
+braille_crops/train/283_region0.jpg	3rd floor	⠼⠉⠗⠙ ⠋⠇⠕⠕⠗	floor_number	floor
+braille_crops/train/284_region0.jpg	closet	⠉⠇⠕⠎⠑⠞	word	other
+braille_crops/train/285_region0.jpg	push	⠏⠥⠎⠓	facility_sign	other
+braille_crops/train/285_region1.jpg	pull	⠏⠥⠇⠇	facility_sign	other
+braille_crops/train/286_region0.jpg	gents toilet	⠛⠑⠝⠞⠎ ⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/train/287_region0.jpg	404	⠼⠙⠚⠙	room_number	room_number
+braille_crops/train/288_region0.jpg	ladies toilet	⠇⠁⠙⠊⠑⠎ ⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/train/288_region1.jpg	restroom	⠗⠑⠎⠞⠗⠕⠕⠍	restroom_sign	restroom
+braille_crops/train/288_region2.jpg	stairs	⠎⠞⠁⠊⠗⠎	facility_sign	other
+braille_crops/train/288_region3.jpg	gents toilet	⠛⠑⠝⠞⠎ ⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/train/29_region0.jpg	write on.	⠺⠗⠊⠞⠑ ⠕⠝⠲	phrase	other
+braille_crops/train/290_region0.jpg	Dining Room	⠠⠙⠊⠝⠊⠝⠛ ⠠⠗⠕⠕⠍	facility_sign	canteen
+braille_crops/train/291_region0.jpg	Lounge	⠠⠇⠕⠥⠝⠛⠑	facility_sign	other
+braille_crops/train/292_region0.jpg	Cinema	⠠⠉⠊⠝⠑⠍⠁	facility_sign	other
+braille_crops/train/293_region0.jpg	Balcony	⠠⠃⠁⠇⠉⠕⠝⠽	facility_sign	other
+braille_crops/train/294_region0.jpg	Activities Room	⠠⠁⠉⠞⠊⠧⠊⠞⠊⠑⠎ ⠠⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/295_region0.jpg	Visitors Toilet	⠠⠧⠊⠎⠊⠞⠕⠗⠎ ⠠⠞⠕⠊⠇⠑⠞	facility_sign	other
+braille_crops/train/296_region0.jpg	Courtyard	⠠⠉⠕⠥⠗⠞⠽⠁⠗⠙	facility_sign	other
+braille_crops/train/297_region0.jpg	175	⠼⠁⠛⠑	room_number	room_number
+braille_crops/train/299_region0.jpg	elevator	⠑⠇⠑⠧⠁⠞⠕⠗	facility_sign	elevator
+braille_crops/train/30_region0.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/train/30_region1.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/train/30_region2.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/train/30_region3.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/train/300_region0.jpg	2214	⠼⠃⠃⠁⠙	room_number	room_number
+braille_crops/train/302_region0.jpg	234	⠼⠃⠉⠙	room_number	room_number
+braille_crops/train/305_region0.jpg	S142	⠠⠎⠼⠁⠙⠃	room_number	room_number
+braille_crops/train/306_region0.jpg	ups room	⠥⠏⠎ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/31_region4.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/31_region8.jpg	-1	⠤⠼⠁	floor_number	elevator
+braille_crops/train/311_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/train/314_region0.jpg	345	⠉⠙⠑	room_number	room_number
+braille_crops/train/314_region1.jpg	custom room name	⠉⠥⠎⠞⠕⠍ ⠗⠕⠕⠍ ⠝⠁⠍⠑	phrase	other
+braille_crops/train/319_region0.jpg	gym	⠛⠽⠍	facility_sign	other
+braille_crops/train/322_region0.jpg	server room	⠎⠑⠗⠧⠑⠗ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/33_region1.jpg	their	⠞⠓⠑⠊⠗	word	other
+braille_crops/train/331_region0.jpg	i.t. room	⠊⠲⠞⠲ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/342_region0.jpg	-1	⠤⠼⠁	floor_number	elevator
+braille_crops/train/342_region3.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/342_region4.jpg	4	⠼⠙	floor_number	elevator
+braille_crops/train/342_region5.jpg	5	⠼⠑	floor_number	elevator
+braille_crops/train/342_region6.jpg	6	⠼⠋	floor_number	elevator
+braille_crops/train/342_region7.jpg	7	⠼⠛	floor_number	elevator
+braille_crops/train/342_region8.jpg	8	⠼⠓	floor_number	elevator
+braille_crops/train/342_region9.jpg	9	⠼⠊	floor_number	elevator
+braille_crops/train/342_region10.jpg	10	⠼⠁⠚	floor_number	elevator
+braille_crops/train/342_region13.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/342_region15.jpg	opn	⠕⠏⠝	elevator_button	elevator
+braille_crops/train/345_region0.jpg	7	⠼⠛	number	other
+braille_crops/train/354_region0.jpg	telecom room	⠞⠑⠇⠑⠉⠕⠍ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/356_region0.jpg	12	⠼⠁⠃	number	other
+braille_crops/train/37_region0.jpg	write on.	⠺⠗⠊⠞⠑ ⠕⠝⠲	phrase	other
+braille_crops/train/38_region0.jpg	you	⠽⠕⠥	word	other
+braille_crops/train/38_region1.jpg	like	⠇⠊⠅⠑	word	other
+braille_crops/train/38_region2.jpg	him	⠓⠊⠍	word	other
+braille_crops/train/382_region0.jpg	ADA SIGN DEPO	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/train/383_region0.jpg	101	⠼⠁⠚⠁	room_number	room_number
+braille_crops/train/389_region0.jpg	wheel chair access	⠺⠓⠑⠑⠇ ⠉⠓⠁⠊⠗ ⠁⠉⠉⠑⠎⠎	facility_sign	other
+braille_crops/train/390_region0.jpg	345	⠼⠉⠙⠑	room_number	room_number
+braille_crops/train/397_region0.jpg	37	⠼⠉⠛	floor_number	floor
+braille_crops/train/399_region0.jpg	1	⠼⠁	floor_number	elevator
+braille_crops/train/399_region3.jpg	close	⠉⠇⠕⠎⠑	elevator_button	elevator
+braille_crops/train/4_region0.jpg	stairs descending	⠎⠞⠁⠊⠗⠎ ⠙⠑⠎⠉⠑⠝⠙⠊⠝⠛	facility_sign	stairs
+braille_crops/train/405_region0.jpg	yr text	⠽⠗ ⠞⠑⠭⠞	phrase	other
+braille_crops/train/406_region0.jpg	631	⠋⠉⠁	room_number	room_number
+braille_crops/train/406_region1.jpg	your room name	⠽⠕⠥⠗ ⠗⠕⠕⠍ ⠝⠁⠍⠑	room_number	room_number
+braille_crops/train/408_region0.jpg	-1	⠤⠼⠁	floor_number	elevator
+braille_crops/train/408_region1.jpg	-2	⠤⠼⠃	floor_number	elevator
+braille_crops/train/408_region2.jpg	1	⠼⠁	floor_number	elevator
+braille_crops/train/408_region5.jpg	10	⠼⠁⠚	floor_number	elevator
+braille_crops/train/408_region8.jpg	-2	⠤⠼⠃	floor_number	elevator
+braille_crops/train/41_region0.jpg	Darby Kaye	⠠⠙⠁⠗⠃⠽ ⠠⠅⠁⠽⠑	phrase	other
+braille_crops/train/410_region0.jpg	restroom	⠗⠑⠎⠞⠗⠕⠕⠍	restroom_sign	restroom
+braille_crops/train/411_region0.jpg	disabled toilet	⠙⠊⠎⠁⠃⠇⠑⠙ ⠞⠕⠊⠇⠑⠞	facility_sign	other
+braille_crops/train/412_region0.jpg	lift	⠇⠊⠋⠞	facility_sign	other
+braille_crops/train/413_region0.jpg	ground floor	⠛⠗⠕⠥⠝⠙ ⠋⠇⠕⠕⠗	facility_sign	floor
+braille_crops/train/414_region0.jpg	stairs	⠎⠞⠁⠊⠗⠎	facility_sign	stairs
+braille_crops/train/415_region0.jpg	Head Teacher	⠠⠓⠑⠁⠙ ⠠⠞⠑⠁⠉⠓⠑⠗	facility_sign	school
+braille_crops/train/418_region0.jpg	Medical Room	⠠⠍⠑⠙⠊⠉⠁⠇ ⠠⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/419_region0.jpg	Canteen	⠠⠉⠁⠝⠞⠑⠑⠝	facility_sign	canteen
+braille_crops/train/420_region0.jpg	Cafe	⠠⠉⠁⠋⠑	facility_sign	office
+braille_crops/train/421_region0.jpg	Learning Support	⠠⠊⠑⠁⠗⠝⠊⠝⠛ ⠠⠎⠥⠏⠏⠕⠗⠞	facility_sign	other
+braille_crops/train/422_region0.jpg	Assembly Hall	⠠⠁⠎⠎⠑⠍⠃⠇⠽ ⠠⠓⠁⠇⠇	facility_sign	other
+braille_crops/train/423_region0.jpg	Counselling Room	⠠⠉⠕⠥⠝⠎⠑⠇⠇⠊⠝⠛ ⠠⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/424_region0.jpg	Classroom 10	⠠⠉⠇⠁⠎⠎⠗⠕⠕⠍ ⠼⠁⠚	room_number	school
+braille_crops/train/427_region0.jpg	Library	⠠⠇⠊⠃⠗⠁⠗⠽	facility_sign	school
+braille_crops/train/428_region0.jpg	Baby Change	⠠⠃⠁⠃⠽ ⠠⠉⠓⠁⠝⠛⠑	facility_sign	other
+braille_crops/train/43_region0.jpg	love	⠇⠕⠧⠑	word	other
+braille_crops/train/435_region2.jpg	3	⠼⠉	number	other
+braille_crops/train/440_region3.jpg	4	⠼⠙	floor_number	elevator
+braille_crops/train/440_region4.jpg	5	⠼⠑	floor_number	elevator
+braille_crops/train/440_region6.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/441_region0.jpg	10	⠼⠁⠚	floor_number	elevator
+braille_crops/train/443_region0.jpg	7	⠼⠛	floor_number	elevator
+braille_crops/train/443_region1.jpg	8	⠼⠓	floor_number	elevator
+braille_crops/train/443_region3.jpg	4	⠼⠙	floor_number	elevator
+braille_crops/train/443_region4.jpg	5	⠼⠑	floor_number	elevator
+braille_crops/train/445_region2.jpg	4	⠼⠙	floor_number	elevator
+braille_crops/train/445_region11.jpg	9	⠼⠊	floor_number	elevator
+braille_crops/train/448_region0.jpg	6	⠼⠋	floor_number	elevator
+braille_crops/train/451_region0.jpg	22	⠼⠃⠃	number	other
+braille_crops/train/452_region0.jpg	exercise room	⠑⠭⠑⠗⠉⠊⠎⠑ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/453_region0.jpg	p1	⠏⠼⠁	phrase	other
+braille_crops/train/454_region0.jpg	fire exit	⠋⠊⠗⠑ ⠑⠭⠊⠞	facility_sign	other
+braille_crops/train/456_region0.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/457_region0.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/459_region0.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/46_region0.jpg	Brittany	⠃⠗⠊⠞⠞⠁⠝⠽	word	other
+braille_crops/train/462_region2.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/464_region0.jpg	laundry room	⠇⠁⠥⠝⠙⠗⠽ ⠗⠕⠕⠍	phrase	other
+braille_crops/train/465_region2.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/465_region3.jpg	open	⠕⠏⠑⠝	elevator_button	elevator
+braille_crops/train/465_region5.jpg	shut	⠎⠓⠥⠞	elevator_button	elevator
+braille_crops/train/466_region1.jpg	linie	⠇⠊⠝⠊⠑	facility_sign	other
+braille_crops/train/466_region2.jpg	24, 520	⠼⠃⠙⠂ ⠼⠑⠃⠚	facility_sign	other
+braille_crops/train/471_region0.jpg	lunch room	⠇⠥⠝⠉⠓ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/472_region0.jpg	204	⠼⠃⠚⠙	room_number	room_number
+braille_crops/train/484_region0.jpg	I.T. ROOM	⠠⠊⠲⠞⠲⠀⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/492_region0.jpg	144	⠼⠁⠙⠙	facility_sign	other
+braille_crops/train/494_region0.jpg	server room	⠎⠑⠗⠧⠑⠗ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/50_region0.jpg	COMAT	⠠⠉⠕⠍⠁⠞	word	other
+braille_crops/train/50_region1.jpg	Kiran	⠠⠅⠊⠗⠁⠝	word	other
+braille_crops/train/500_region0.jpg	garbage room	⠛⠁⠗⠃⠁⠛⠑ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/501_region0.jpg	I.T. ROOM	⠠⠊⠲⠞⠲ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/504_region0.jpg	11	⠼⠁⠁	number	other
+braille_crops/train/510_region0.jpg	electrical room	⠑⠇⠑⠉⠞⠗⠊⠉⠁⠇ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/512_region0.jpg	supply room	⠎⠥⠏⠏⠇⠽ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/train/516_region0.jpg	7 floor	⠼⠛ ⠋⠇⠕⠕⠗	floor_number	floor
+braille_crops/train/517_region0.jpg	112	⠼⠁⠁⠃	number	other
+braille_crops/train/518_region0.jpg	lift	⠇⠊⠋⠞	facility_sign	other
+braille_crops/train/52_region0.jpg	unisex toilet rh	⠥⠝⠊⠎⠑⠭ ⠞⠕⠊⠇⠑⠞ ⠗⠓	restroom_sign	restroom
+braille_crops/train/520_region0.jpg	4	⠼⠙	floor_number	elevator
+braille_crops/train/520_region1.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/train/520_region3.jpg	12	⠼⠁⠃	floor_number	elevator
+braille_crops/train/520_region4.jpg	11	⠼⠁⠁	floor_number	elevator
+braille_crops/train/520_region5.jpg	10	⠼⠁⠚	floor_number	elevator
+braille_crops/train/533_region0.jpg	4 floor	⠼⠙ ⠋⠇⠕⠕⠗	floor_number	floor
+braille_crops/train/534_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	facility_sign	other
+braille_crops/train/535_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	facility_sign	other
+braille_crops/train/536_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	facility_sign	other
+braille_crops/train/537_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	facility_sign	other
+braille_crops/train/538_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	facility_sign	other
+braille_crops/train/542_region0.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/train/549_region0.jpg	303	⠼⠉⠚⠉	room_number	room_number
+braille_crops/train/554_region0.jpg	101	⠼⠁⠚⠁	room_number	room_number
+braille_crops/train/557_region0.jpg	4	⠼⠙	floor_number	elevator
+braille_crops/train/559_region0.jpg	Male	⠠⠍⠁⠇⠑	restroom_sign	restroom
+braille_crops/train/563_region0.jpg	Female	⠠⠋⠑⠍⠁⠇⠑	restroom_sign	restroom
+braille_crops/train/569_region0.jpg	Male Ambulant Toilet	⠠⠍⠁⠇⠑ ⠠⠁⠍⠃⠥⠇⠁⠝⠞ ⠠⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/train/575_region2.jpg	1	⠼⠁	room_number	elevator
+braille_crops/train/579_region27.jpg	2	⠼⠃	number	other
+braille_crops/train/579_region28.jpg	3	⠼⠉	number	other
+braille_crops/train/579_region29.jpg	4	⠼⠙	number	other
+braille_crops/train/579_region30.jpg	5	⠼⠑	number	other
+braille_crops/train/579_region32.jpg	7	⠼⠛	number	other
+braille_crops/train/579_region33.jpg	8	⠼⠓	number	other
+braille_crops/train/583_region29.jpg	4	⠼⠙	number	other
+braille_crops/train/583_region30.jpg	5	⠼⠑	number	other
+braille_crops/train/583_region31.jpg	6	⠼⠋	number	other
+braille_crops/train/589_region0.jpg	1	⠼⠁	number	other
+braille_crops/train/589_region1.jpg	2	⠼⠃	number	other
+braille_crops/train/589_region2.jpg	3	⠼⠉	number	other
+braille_crops/train/589_region3.jpg	4	⠼⠙	number	other
+braille_crops/train/589_region4.jpg	5	⠼⠑	number	other
+braille_crops/train/589_region5.jpg	6	⠼⠋	number	other
+braille_crops/train/589_region6.jpg	7	⠼⠛	number	other
+braille_crops/train/589_region7.jpg	8	⠼⠓	number	other
+braille_crops/train/589_region8.jpg	9	⠼⠊	number	other
+braille_crops/train/589_region9.jpg	0	⠼⠚	number	other
+braille_crops/train/590_region0.jpg	13	⠼⠁⠉	floor_number	elevator
+braille_crops/train/590_region1.jpg	33	⠼⠉⠉	floor_number	elevator
+braille_crops/train/590_region2.jpg	36	⠼⠉⠋	floor_number	elevator
+braille_crops/train/590_region3.jpg	B1	⠠⠃⠼⠁	floor_number	elevator
+braille_crops/train/590_region4.jpg	8	⠼⠓	elevator_button	elevator
+braille_crops/train/590_region5.jpg	28	⠼⠃⠓	floor_number	elevator
+braille_crops/train/63_region0.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/64_region0.jpg	miss you	⠍⠊⠎⠎ ⠽⠕⠥	phrase	other
+braille_crops/train/64_region1.jpg	i love u	⠊ ⠇⠕⠧⠑ ⠥	phrase	other
+braille_crops/train/64_region2.jpg	love	⠇⠕⠧⠑	word	other
+braille_crops/train/67_region0.jpg	braille IANT	⠃⠗⠁⠊⠇⠇⠑⠠⠊⠁⠝⠞	phrase	other
+braille_crops/train/70_region0.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/train/78_region0.jpg	david	⠙⠁⠧⠊⠙	word	other
+braille_crops/train/79_region0.jpg	SMILE	⠠⠠⠎⠍⠊⠇⠑	word	other
+braille_crops/train/8_region0.jpg	glady lord	⠛⠇⠁⠙⠽ ⠇⠕⠗⠙	phrase	other
+braille_crops/train/80_region0.jpg	victoria	⠧⠊⠉⠞⠕⠗⠊⠁	word	other
+braille_crops/train/80_region1.jpg	sally	⠎⠁⠇⠇⠽	word	other
+braille_crops/train/80_region2.jpg	debbie	⠙⠑⠃⠃⠊⠑	word	other
+braille_crops/train/80_region3.jpg	elijah	⠑⠇⠊⠚⠁⠓	word	other
+braille_crops/train/83_region0.jpg	write on.	⠺⠗⠊⠞⠑ ⠕⠝⠲	phrase	other
+braille_crops/train/85_region0.jpg	write on.	⠺⠗⠊⠞⠑ ⠕⠝⠲	phrase	other
+braille_crops/train/98_region0.jpg	Thank You	⠠⠞⠓⠁⠝⠅ ⠠⠽⠕⠥	phrase	other
+braille_crops/train/99_region0.jpg	Thank you!	⠠⠞⠓⠁⠝⠅ ⠽⠕⠥⠖	phrase	other

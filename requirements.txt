@@ -1,0 +1,25 @@
+# ==============================================================================
+# E-Braille-Sign Benchmark & Symbolic Decoupling Pipeline - Requirements
+# Covers training, validation tuning, E2E YOLO+STR spotting, stats & rendering
+# ==============================================================================
+
+# Core Deep Learning & Sequence Recognition
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+scipy>=1.9.0
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+pillow>=9.0.0
+pandas>=1.5.0
+
+# Front-End Detection & COCO Evaluation (required for E2E & OOF occlusion audit)
+ultralytics>=8.4.0
+pycocotools>=2.0.7
+
+# Figure Generation & Manuscript Compilation
+matplotlib>=3.5.0
+seaborn>=0.12.0
+python-docx>=0.8.11
+PyMuPDF>=1.23.0
+pywin32>=306; sys_platform == "win32"

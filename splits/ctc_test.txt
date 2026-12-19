@@ -1,0 +1,99 @@
+braille_crops/test/104_region0.jpg	Merry Christmas	⠠⠍⠑⠗⠗⠽ ⠠⠉⠓⠗⠊⠎⠞⠍⠁⠎	phrase	other
+braille_crops/test/106_region0.jpg	Happy Holidays	⠠⠓⠁⠏⠏⠽ ⠠⠓⠕⠇⠊⠙⠁⠽⠎	phrase	other
+braille_crops/test/115_region0.jpg	Congratulations	⠠⠉⠕⠝⠛⠗⠁⠞⠥⠇⠁⠞⠊⠕⠝⠎	word	other
+braille_crops/test/137_region0.jpg	recycle	⠗⠑⠉⠽⠉⠇⠑	facility_sign	other
+braille_crops/test/149_region0.jpg	welt-	⠺⠑⠇⠞⠤	word	other
+braille_crops/test/149_region1.jpg	braille-	⠃⠗⠁⠊⠇⠇⠑⠤	word	other
+braille_crops/test/149_region2.jpg	jahr	⠚⠁⠓⠗	word	other
+braille_crops/test/149_region3.jpg	1975	⠼⠁⠊⠛⠑	number	other
+braille_crops/test/158_region0.jpg	Merry Christmas	⠠⠍⠑⠗⠗⠽ ⠠⠉⠓⠗⠊⠎⠞⠍⠁⠎	phrase	other
+braille_crops/test/16_region0.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/test/16_region1.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/test/166_region0.jpg	lock	⠇⠕⠉⠅	facility_sign	other
+braille_crops/test/171_region0.jpg	Lobby	⠠⠇⠕⠃⠃⠽	facility_sign	other
+braille_crops/test/175_region0.jpg	3	⠼⠉	floor_number	floor
+braille_crops/test/193_region0.jpg	B2	⠠⠃ ⠼⠃	floor_number	elevator
+braille_crops/test/2_region0.jpg	cinnamon	⠉⠊⠝⠝⠁⠍⠕⠝	word	other
+braille_crops/test/206_region0.jpg	Secamanos	⠠⠎⠑⠉⠁⠍⠁⠝⠕⠎	facility_sign	other
+braille_crops/test/226_region0.jpg	750	⠼⠛`⠑⠚	room_number	room_number
+braille_crops/test/231_region0.jpg	Hair Salon	⠠⠓⠁⠊⠗ ⠠⠎⠁⠇⠕⠝	facility_sign	other
+braille_crops/test/233_region0.jpg	Floor 1	⠠⠋⠇⠕⠕⠗ ⠼⠁	floor_number	floor
+braille_crops/test/238_region0.jpg	family	⠋⠁⠍⠊⠇⠽	word	other
+braille_crops/test/239_region0.jpg	1506	⠼⠁⠑⠚⠋	room_number	room_number
+braille_crops/test/25_region0.jpg	write on.	⠺⠗⠊⠞⠑ ⠕⠝⠲	phrase	other
+braille_crops/test/271_region0.jpg	3C	⠼⠉ ⠠⠉	facility_sign	other
+braille_crops/test/272_region0.jpg	love	⠇⠕⠧⠑	word	other
+braille_crops/test/298_region0.jpg	S7210	⠠⠎ ⠼⠛⠃⠁⠚	room_number	room_number
+braille_crops/test/3_region0.jpg	Jabon	⠠⠚⠁⠃⠕⠝	facility_sign	other
+braille_crops/test/301_region0.jpg	818	⠼⠓⠁⠓	room_number	room_number
+braille_crops/test/303_region0.jpg	gym	⠛⠽⠍	facility_sign	other
+braille_crops/test/308_region0.jpg	16	⠼⠁⠋	floor_number	elevator
+braille_crops/test/308_region1.jpg	17	⠼⠁⠛	floor_number	elevator
+braille_crops/test/308_region2.jpg	18	⠼⠁⠓	floor_number	elevator
+braille_crops/test/308_region3.jpg	19	⠼⠁⠊	floor_number	elevator
+braille_crops/test/308_region4.jpg	20	⠼⠃⠚	floor_number	elevator
+braille_crops/test/308_region5.jpg	8	⠼⠓	floor_number	elevator
+braille_crops/test/308_region6.jpg	9	⠼⠊	floor_number	elevator
+braille_crops/test/308_region7.jpg	10	⠼⠁⠚	floor_number	elevator
+braille_crops/test/308_region8.jpg	11	⠼⠁⠁	floor_number	elevator
+braille_crops/test/308_region9.jpg	12	⠼⠁⠃	floor_number	elevator
+braille_crops/test/308_region10.jpg	-1	⠤⠼⠁	floor_number	elevator
+braille_crops/test/308_region13.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/test/308_region14.jpg	4	⠼⠙	floor_number	elevator
+braille_crops/test/316_region0.jpg	restrooms	⠗⠑⠎⠞⠗⠕⠕⠍⠎	restroom_sign	restroom
+braille_crops/test/317_region0.jpg	10 floor	⠼⠁⠚ ⠋⠇⠕⠕⠗	floor_number	floor
+braille_crops/test/330_region0.jpg	garbage room	⠛⠁⠗⠃⠁⠛⠑ ⠗⠕⠕⠝	facility_sign	other
+braille_crops/test/332_region0.jpg	ahu room	⠁⠓⠥ ⠗⠕⠕⠍	facility_sign	other
+braille_crops/test/334_region0.jpg	storage	⠎⠞⠕⠗⠁⠛⠑	facility_sign	other
+braille_crops/test/336_region0.jpg	exam room 5	⠑⠭⠁⠍ ⠗⠕⠕⠍ ⠼⠑	room_number	school
+braille_crops/test/339_region0.jpg	elevator	⠠⠑⠇⠑⠧⠁⠞⠕⠗	facility_sign	elevator
+braille_crops/test/34_region0.jpg	Thank	⠠⠞⠓⠁⠝⠅	word	other
+braille_crops/test/34_region1.jpg	You	⠠⠽⠕⠥	word	other
+braille_crops/test/36_region0.jpg	274	⠃⠛⠙	room_number	room_number
+braille_crops/test/366_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/test/370_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/test/384_region0.jpg	exit	⠑⠭⠊⠞	facility_sign	other
+braille_crops/test/391_region0.jpg	toilet	⠞⠕⠊⠇⠑⠞	restroom_sign	restroom
+braille_crops/test/392_region0.jpg	restroom	⠗⠑⠎⠞⠗⠕⠕⠍	restroom_sign	restroom
+braille_crops/test/393_region0.jpg	restroom	⠗⠑⠎⠞⠗⠕⠕⠍	restroom_sign	restroom
+braille_crops/test/395_region0.jpg	112	⠼⠁⠁⠃	room_number	room_number
+braille_crops/test/40_region0.jpg	write on.	⠺⠗⠊⠞⠑ ⠕⠝⠲	phrase	other
+braille_crops/test/403_region0.jpg	25	⠼⠃⠑	floor_number	floor
+braille_crops/test/426_region0.jpg	First Aid	⠠⠋⠊⠗⠎⠞ ⠠⠁⠊⠙	facility_sign	other
+braille_crops/test/434_region0.jpg	women	⠺⠕⠍⠑⠝	restroom_sign	restroom
+braille_crops/test/438_region0.jpg	elevator	⠑⠇⠑⠧⠁⠞⠕⠗	facility_sign	elevator
+braille_crops/test/439_region0.jpg	9	⠼⠊	floor_number	elevator
+braille_crops/test/45_region0.jpg	804	⠼⠓⠚⠙	room_number	room_number
+braille_crops/test/45_region1.jpg	805	⠼⠓⠚⠑	room_number	room_number
+braille_crops/test/455_region0.jpg	6	⠼⠋	floor_number	elevator
+braille_crops/test/476_region0.jpg	3	⠼⠉	floor_number	elevator
+braille_crops/test/476_region2.jpg	23	⠼⠃⠉	floor_number	elevator
+braille_crops/test/477_region0.jpg	8	⠼⠓	floor_number	elevator
+braille_crops/test/477_region1.jpg	up	⠥⠏	elevator_button	elevator
+braille_crops/test/479_region0.jpg	15	⠼⠁⠑	number	other
+braille_crops/test/480_region0.jpg	no smoking	⠝⠕ ⠎⠍⠕⠅⠊⠝⠛	warning_sign	other
+braille_crops/test/487_region0.jpg	fire exit	⠋⠊⠗⠑ ⠑⠭⠊⠞	facility_sign	other
+braille_crops/test/495_region0.jpg	5	⠼⠑	number	other
+braille_crops/test/496_region0.jpg	janitor	⠚⠁⠝⠊⠞⠕⠗	facility_sign	other
+braille_crops/test/507_region0.jpg	3rd floor	⠼⠉⠗⠙ ⠋⠇⠕⠕⠗	floor_number	floor
+braille_crops/test/51_region0.jpg	1012 0012 3456 7890	⠼⠁⠚⠁⠃ ⠚⠚⠁⠃ ⠉⠙⠑⠋ ⠛⠓⠊⠚	number	other
+braille_crops/test/51_region2.jpg	123	⠼⠁⠃⠉	number	other
+braille_crops/test/513_region0.jpg	8	⠼⠓	number	other
+braille_crops/test/515_region0.jpg	lobby	⠇⠕⠃⠃⠽	facility_sign	other
+braille_crops/test/532_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	restroom_sign	restroom
+braille_crops/test/539_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	restroom_sign	restroom
+braille_crops/test/543_region0.jpg	317	⠼⠉⠁⠛	number	other
+braille_crops/test/546_region0.jpg	4215	⠼⠙⠃⠁⠑	room_number	room_number
+braille_crops/test/553_region0.jpg	ADA SIGN DEPOT	⠠⠠⠁⠙⠁ ⠎⠊⠛⠝ ⠙⠑⠏⠕⠞	phrase	other
+braille_crops/test/57_region0.jpg	hello	⠓⠑⠇⠇⠕	word	other
+braille_crops/test/82_region0.jpg	write on.	⠺⠗⠊⠞⠑ ⠕⠝⠲	phrase	other
+braille_crops/test/9_region0.jpg	17	⠼⠁⠛	floor_number	elevator
+braille_crops/test/9_region1.jpg	17	⠼⠁⠛	floor_number	elevator
+braille_crops/test/9_region2.jpg	15	⠼⠁⠑	floor_number	elevator
+braille_crops/test/9_region3.jpg	16	⠼⠁⠋	floor_number	elevator
+braille_crops/test/9_region4.jpg	13	⠼⠁⠉	floor_number	elevator
+braille_crops/test/9_region5.jpg	14	⠼⠁⠙	floor_number	elevator
+braille_crops/test/9_region6.jpg	11	⠼⠁⠁	floor_number	elevator
+braille_crops/test/9_region7.jpg	12	⠼⠁⠃	floor_number	elevator
+braille_crops/test/97_region0.jpg	1	⠼⠁	floor_number	elevator
+braille_crops/test/97_region2.jpg	3	⠼⠉	floor_number	elevator

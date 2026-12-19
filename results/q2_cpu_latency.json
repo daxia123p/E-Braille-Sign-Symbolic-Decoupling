@@ -1,0 +1,74 @@
+{
+  "hardware": {
+    "cpu_model": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "torch_threads": 24,
+    "torch_version": "2.8.0+cu129",
+    "device": "cpu",
+    "peak_rss_mb": 869.7
+  },
+  "detector_only_cpu": {
+    "checkpoint": "fold0_seed123/detector_baseline/best.pt",
+    "mean_ms_per_image": 142.76,
+    "fps": 7.0
+  },
+  "single_crop_recognizer_cpu_ms": {
+    "route_b_cell65_matched_crnn": 47.58,
+    "route_b_cell65_ebraillenet": 49.34,
+    "route_b_cell65_svtr_tiny": 18.97,
+    "route_b_cell65_vitstr_tiny": 20.78
+  },
+  "e2e_cpu_on_70_images": {
+    "route_b_cell65_matched_crnn": {
+      "pad_used": "rel_15pct",
+      "greedy": {
+        "mean_ms_per_image": 213.63,
+        "std_ms_per_image": 3.16,
+        "fps": 4.68
+      },
+      "beam_train_lex": {
+        "mean_ms_per_image": 224.95,
+        "std_ms_per_image": 2.13,
+        "fps": 4.45
+      }
+    },
+    "route_b_cell65_ebraillenet": {
+      "pad_used": "rel_20pct",
+      "greedy": {
+        "mean_ms_per_image": 213.4,
+        "std_ms_per_image": 3.01,
+        "fps": 4.69
+      },
+      "beam_train_lex": {
+        "mean_ms_per_image": 229.56,
+        "std_ms_per_image": 5.59,
+        "fps": 4.36
+      }
+    },
+    "route_b_cell65_svtr_tiny": {
+      "pad_used": "rel_20pct",
+      "greedy": {
+        "mean_ms_per_image": 171.65,
+        "std_ms_per_image": 3.01,
+        "fps": 5.83
+      },
+      "beam_train_lex": {
+        "mean_ms_per_image": 183.05,
+        "std_ms_per_image": 2.75,
+        "fps": 5.46
+      }
+    },
+    "route_b_cell65_vitstr_tiny": {
+      "pad_used": "fixed_8px",
+      "greedy": {
+        "mean_ms_per_image": 175.2,
+        "std_ms_per_image": 1.48,
+        "fps": 5.71
+      },
+      "beam_train_lex": {
+        "mean_ms_per_image": 189.0,
+        "std_ms_per_image": 1.73,
+        "fps": 5.29
+      }
+    }
+  }
+}

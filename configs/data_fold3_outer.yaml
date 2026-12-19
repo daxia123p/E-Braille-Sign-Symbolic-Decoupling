@@ -1,0 +1,7 @@
+# E-Braille-Sign Relative Fold 3 Outer Config
+
+path: .
+val: splits/fold3_outer_val.txt
+
+names:
+  0: braille_region
